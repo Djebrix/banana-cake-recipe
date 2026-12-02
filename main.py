@@ -13,7 +13,7 @@ Heat oven to 175C/350F. Butter and flour a 9x5-in loaf pan. Cream butter and sug
 
 Bake 55-65 min until a skewer shows moist crumbs, not wet batter. Cool in pan 10 min, then turn out.
 
-Expect a tender golden crumb, warm caramel-banana aroma, deep banana flavour in every bite.
+Expect a tender golden crumb, warm caramel-banana aroma, and deep banana flavour that lingers in every bite.
 
 Variations: 1) Brown-butter walnut: brown butter first, fold in 100 g toasted walnuts. 2) Spiced chocolate: swap 50 g flour for cocoa, add 1 tsp cinnamon.
 
